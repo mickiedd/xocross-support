@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support and privacy information for the XoCross tic-tac-toe game for iPhone and iPad.">
+  <title>XoCross · Support and Privacy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      color: #fff5e6;
+      background: #170b06;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header, main, footer {
+      width: min(100% - 2.5rem, 44rem);
+      margin-inline: auto;
+    }
+    header {
+      padding: clamp(2.5rem, 10vw, 5rem) 0 2.5rem;
+      border-bottom: 1px solid #6b4232;
+    }
+    h1, h2 { line-height: 1.1; }
+    h1 {
+      margin: 0.4rem 0 0.9rem;
+      font-size: clamp(3rem, 12vw, 6rem);
+      letter-spacing: -0.065em;
+    }
+    h2 { margin-top: 0; font-size: clamp(1.6rem, 5vw, 2.25rem); }
+    .marks {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 900;
+    }
+    .marks span {
+      width: 2.4rem;
+      height: 2.4rem;
+      display: grid;
+      place-items: center;
+      border: 1px solid currentColor;
+      border-radius: 0.65rem;
+      font-size: 1.45rem;
+      line-height: 1;
+    }
+    .cross { color: #9ae846; }
+    .circle { color: #ff9271; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; }
+    section { margin-block: 2.75rem; scroll-margin-top: 1rem; }
+    p { max-width: 62ch; }
+    a { color: #ffc783; text-underline-offset: 0.25em; }
+    a:focus-visible { outline: 2px solid #ffc783; outline-offset: 4px; }
+    footer {
+      padding: 1.5rem 0 2.5rem;
+      border-top: 1px solid #6b4232;
+      color: #ebc7b8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="marks" aria-hidden="true"><span class="cross">X</span><span class="circle">O</span></div>
+    <h1>XoCross</h1>
+    <p>A tic-tac-toe game for iPhone and iPad.</p>
+    <nav aria-label="XoCross">
+      <a href="#support">Support</a>
+      <a href="#privacy">Privacy policy</a>
+      <a href="https://apps.apple.com/app/id443411549">App Store</a>
+    </nav>
+  </header>
+  <main>
+    <section id="support">
+      <h2>Support</h2>
+      <p>You play as O and go first. Line up three marks across, down, or diagonally to win. Tap the question mark on the game screen to choose a difficulty or reset the score.</p>
+      <p>For help or to report a bug, <a href="https://github.com/mickiedd/xocross-support/issues/new">contact XoCross support on GitHub</a>. Include your device model, iOS or iPadOS version, and the steps to reproduce the problem. GitHub issues are public, so leave out personal or sensitive information.</p>
+    </section>
+    <section id="privacy">
+      <h2>Privacy policy</h2>
+      <p>This policy applies to XoCross version 1.1 for iPhone and iPad.</p>
+      <p>XoCross runs on your device and does not collect, transmit, or share personal information. The game works offline. It has no accounts, advertising, tracking, or analytics. Your scores and game settings stay in the current session and are cleared when the app closes.</p>
+      <p>If you open this website or use the support link, GitHub hosts those pages and handles any information you enter there under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. You can use the support link for questions about this policy.</p>
+    </section>
+  </main>
+  <footer>XoCross by Ratter Zhou</footer>
+</body>
+</html>
